@@ -19,6 +19,7 @@ PyJWT[crypto]
 # Web tools
 firecrawl-py
 parallel-web>=0.4.2
+scrapling[ai,fetchers]>=0.2.96
 
 # Image generation
 fal-client
